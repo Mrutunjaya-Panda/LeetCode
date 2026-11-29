@@ -15,6 +15,7 @@ class Solution {
             cheapestPrice = Math.min(cheapestPrice, p);
         }
 
+        //T.C:- O(nlogn)
         // factorSum[f] = how many items have a factor that is a multiple of f (including f itself)
         int[] factorSum = new int[n + 1]; // f -> f, 2f, 3f....
         for (int f = 1; f <= n; f++) {
