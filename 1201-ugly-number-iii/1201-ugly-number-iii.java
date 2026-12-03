@@ -1,50 +1,67 @@
 class Solution {
+    //Approach (Maths + Bianry Search)
+    //T.C = O(log(min(a,b,c)))  +  O(log(r - l)) , l = 1, r = 2e9
+    //         (lcm setup)        (binary search)
+    //S.C : O(1)
+    private long ab, bc, ac, abc;
+    int a,b,c;
+    private long gcd(long x,long y){
+        if(x == 0){
+            return y;
+        }
+        if(y == 0){
+            return x;
+        }
+        return gcd(y,x%y);
+    }
+    // private long gcd(long x, long y) {
+    //     while (y != 0) {
+    //         long t = x % y;
+    //         x = y;
+    //         y = t;
+    //     }
+    //     return x;
+    // }
 
+    //lcm
+    private long lcm(long x,long y){
+        return (x*y)/gcd(x,y);
+    }
+    private long countUglyNums(long x){
+        //with Inclusion-Exclusion principle concept.
+        long cnt = x/a+x/b+x/c;
+        cnt -= x/ab;
+        cnt -= x/bc;
+        cnt -= x/ac;
+        cnt += x/abc;
+
+        return cnt;
+    }
     public int nthUglyNumber(int n, int a, int b, int c) {
-        // Precompute four LCMs so each evaluation of f(x) takes O(1) time.
-        long lab = lcm(a, b);
-        long lac = lcm(a, c);
-        long lbc = lcm(b, c);
-        long labc = lcm(lab, c);
+        this.a = a;
+        this.b = b;
+        this.c = c;
+        ab = lcm(a,b);
+        bc = lcm(b,c);
+        ac = lcm(a,c);
+        abc = lcm(ab,c);
 
-        // Binary search for the smallest x with f(x) >= n, the n-th ugly number.
-        long lo = 1,
-            hi = 2000000000L;
-        while (lo < hi) {
-            long mid = lo + (hi - lo) / 2;
-            if (countUgly(mid, a, b, c, lab, lac, lbc, labc) >= n) {
-                hi = mid;
-            } else {
-                lo = mid + 1;
+        //apply binary search on answers i.e n.
+
+        long l = 1;
+        long r = (long)2e9;
+        long res = r;
+        while(l<=r){
+            long mid = l+(r-l)/2;
+
+            if(countUglyNums(mid) >= n){
+                res = mid;
+                r = mid-1;
+            }else{
+                l = mid+1;
             }
+            
         }
-        return (int) lo;
-    }
-
-    // Inclusion-exclusion: count the ugly numbers in [1, x].
-    private long countUgly(
-        long x,
-        long a,
-        long b,
-        long c,
-        long lab,
-        long lac,
-        long lbc,
-        long labc
-    ) {
-        return x / a + x / b + x / c - x / lab - x / lac - x / lbc + x / labc;
-    }
-
-    private long lcm(long x, long y) {
-        return (x / gcd(x, y)) * y;
-    }
-
-    private long gcd(long x, long y) {
-        while (y != 0) {
-            long temp = y;
-            y = x % y;
-            x = temp;
-        }
-        return x;
+        return (int)res;
     }
 }
