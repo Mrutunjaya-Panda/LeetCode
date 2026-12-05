@@ -241,6 +241,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3499-maximize-active-section-with-trade-i](https://github.com/Mrutunjaya-Panda/LeetCode/tree/master/3499-maximize-active-section-with-trade-i) |
 | [3501-maximize-active-section-with-trade-ii](https://github.com/Mrutunjaya-Panda/LeetCode/tree/master/3501-maximize-active-section-with-trade-ii) |
 | [3517-smallest-palindromic-rearrangement-i](https://github.com/Mrutunjaya-Panda/LeetCode/tree/master/3517-smallest-palindromic-rearrangement-i) |
+| [3561-resulting-string-after-adjacent-removals](https://github.com/Mrutunjaya-Panda/LeetCode/tree/main/3561-resulting-string-after-adjacent-removals/) | Medium |
 | [3720-lexicographically-smallest-permutation-greater-than-target](https://github.com/Mrutunjaya-Panda/LeetCode/tree/master/3720-lexicographically-smallest-permutation-greater-than-target) |
 | [3734-lexicographically-smallest-palindromic-permutation-greater-than-target](https://github.com/Mrutunjaya-Panda/LeetCode/tree/master/3734-lexicographically-smallest-palindromic-permutation-greater-than-target) |
 | [3841-palindromic-path-queries-in-a-tree](https://github.com/Mrutunjaya-Panda/LeetCode/tree/main/3841-palindromic-path-queries-in-a-tree/) | Hard |
@@ -258,6 +259,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1111-maximum-nesting-depth-of-two-valid-parentheses-strings](https://github.com/Mrutunjaya-Panda/LeetCode/tree/master/1111-maximum-nesting-depth-of-two-valid-parentheses-strings) |
 | [1190-reverse-substrings-between-each-pair-of-parentheses](https://github.com/Mrutunjaya-Panda/LeetCode/tree/master/1190-reverse-substrings-between-each-pair-of-parentheses) |
 | [3420-count-non-decreasing-subarrays-after-k-operations](https://github.com/Mrutunjaya-Panda/LeetCode/tree/main/3420-count-non-decreasing-subarrays-after-k-operations/) | Hard |
+| [3561-resulting-string-after-adjacent-removals](https://github.com/Mrutunjaya-Panda/LeetCode/tree/main/3561-resulting-string-after-adjacent-removals/) | Medium |
 ## Greedy
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -305,6 +307,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3069-distribute-elements-into-two-arrays-i](https://github.com/Mrutunjaya-Panda/LeetCode/tree/master/3069-distribute-elements-into-two-arrays-i) |
 | [3360-stone-removal-game](https://github.com/Mrutunjaya-Panda/LeetCode/tree/main/3360-stone-removal-game/) | Easy |
 | [3498-reverse-degree-of-a-string](https://github.com/Mrutunjaya-Panda/LeetCode/tree/master/3498-reverse-degree-of-a-string) |
+| [3561-resulting-string-after-adjacent-removals](https://github.com/Mrutunjaya-Panda/LeetCode/tree/main/3561-resulting-string-after-adjacent-removals/) | Medium |
 ## Enumeration
 | Problem Name | Difficulty |
 | ------- | ------- |
