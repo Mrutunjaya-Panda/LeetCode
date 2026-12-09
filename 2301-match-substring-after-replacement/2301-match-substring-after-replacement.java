@@ -1,4 +1,7 @@
 class Solution {
+    //Approach : (Check all substring of size sub.length() and use map for efficient check)
+    //T.C : O(m*n)
+    //S.C : O(M), M = total characters in mappings (since only alphabet and digits - can be treated as constant)
     public boolean matchReplacement(String s, String sub, char[][] mappings) {
         int m = s.length();
         int n = sub.length();
@@ -8,10 +11,12 @@ class Solution {
         for(char[] ms:mappings){
             char from = ms[0];
             char to = ms[1];
-            if(!mp.containsKey(from)){
-                mp.put(from, new HashSet<>());
-            }
-            mp.get(from).add(to);
+            // if(!mp.containsKey(from)){
+            //     mp.put(from, new HashSet<>());
+            // }
+            // mp.get(from).add(to);
+            //OR
+            mp.computeIfAbsent(from, k -> new HashSet<>()).add(to);
         }
 
         //now make n length window in s and check wheather this subarray matches with sub
