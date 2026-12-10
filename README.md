@@ -41,6 +41,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2213-longest-substring-of-one-repeating-character](https://github.com/Mrutunjaya-Panda/LeetCode/tree/master/2213-longest-substring-of-one-repeating-character) |
 | [2256-minimum-average-difference](https://github.com/Mrutunjaya-Panda/LeetCode/tree/main/2256-minimum-average-difference/) | Medium |
 | [2267-check-if-there-is-a-valid-parentheses-string-path](https://github.com/Mrutunjaya-Panda/LeetCode/tree/master/2267-check-if-there-is-a-valid-parentheses-string-path) |
+| [2295-replace-elements-in-an-array](https://github.com/Mrutunjaya-Panda/LeetCode/tree/main/2295-replace-elements-in-an-array/) | Medium |
 | [2301-match-substring-after-replacement](https://github.com/Mrutunjaya-Panda/LeetCode/tree/main/2301-match-substring-after-replacement/) | Hard |
 | [2567-minimum-score-by-changing-two-elements](https://github.com/Mrutunjaya-Panda/LeetCode/tree/main/2567-minimum-score-by-changing-two-elements/) | Medium |
 | [2747-count-zero-request-servers](https://github.com/Mrutunjaya-Panda/LeetCode/tree/main/2747-count-zero-request-servers/) | Medium |
@@ -97,6 +98,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1520-maximum-number-of-non-overlapping-substrings](https://github.com/Mrutunjaya-Panda/LeetCode/tree/master/1520-maximum-number-of-non-overlapping-substrings) |
 | [1658-minimum-operations-to-reduce-x-to-zero](https://github.com/Mrutunjaya-Panda/LeetCode/tree/master/1658-minimum-operations-to-reduce-x-to-zero) |
 | [1807-evaluate-the-bracket-pairs-of-a-string](https://github.com/Mrutunjaya-Panda/LeetCode/tree/master/1807-evaluate-the-bracket-pairs-of-a-string) |
+| [2295-replace-elements-in-an-array](https://github.com/Mrutunjaya-Panda/LeetCode/tree/main/2295-replace-elements-in-an-array/) | Medium |
 | [2301-match-substring-after-replacement](https://github.com/Mrutunjaya-Panda/LeetCode/tree/main/2301-match-substring-after-replacement/) | Hard |
 | [2747-count-zero-request-servers](https://github.com/Mrutunjaya-Panda/LeetCode/tree/main/2747-count-zero-request-servers/) | Medium |
 | [2913-subarrays-distinct-element-sum-of-squares-i](https://github.com/Mrutunjaya-Panda/LeetCode/tree/main/2913-subarrays-distinct-element-sum-of-squares-i/) | Easy |
@@ -312,6 +314,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1260-shift-2d-grid](https://github.com/Mrutunjaya-Panda/LeetCode/tree/master/1260-shift-2d-grid) |
 | [1606-find-servers-that-handled-most-number-of-requests](https://github.com/Mrutunjaya-Panda/LeetCode/tree/main/1606-find-servers-that-handled-most-number-of-requests/) | Hard |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/Mrutunjaya-Panda/LeetCode/tree/main/2243-calculate-digit-sum-of-a-string/) | Easy |
+| [2295-replace-elements-in-an-array](https://github.com/Mrutunjaya-Panda/LeetCode/tree/main/2295-replace-elements-in-an-array/) | Medium |
 | [3069-distribute-elements-into-two-arrays-i](https://github.com/Mrutunjaya-Panda/LeetCode/tree/master/3069-distribute-elements-into-two-arrays-i) |
 | [3360-stone-removal-game](https://github.com/Mrutunjaya-Panda/LeetCode/tree/main/3360-stone-removal-game/) | Easy |
 | [3498-reverse-degree-of-a-string](https://github.com/Mrutunjaya-Panda/LeetCode/tree/master/3498-reverse-degree-of-a-string) |
