@@ -4,20 +4,23 @@ class Solution {
     //using that char as the end point in all substrings.
     public long appealSum(String s) {
         int n = s.length();
-        int[] lastAppearance = new int[26];
-        Arrays.fill(lastAppearance, -1);
-        long res = 0;
-        for(int i=0;i<n;i++){
-            int currChar = s.charAt(i);
-            //find index in lastAppearance.
-            int currIdx = currChar - 'a';
-            int lastIdx = lastAppearance[currIdx];
+        int[] last = new int[26];
+        Arrays.fill(last, -1);
 
-            res += (lastIdx == -1) ? (long)(i+1)*(n-i) : (long)(i - lastIdx)*(n-i);
+        long result = 0;
 
-            lastAppearance[currIdx] = i;
+        for (int i = 0; i < n; i++) {
+            int ch = s.charAt(i) - 'a';
+
+            long leftStart = i - last[ch];
+            long rightEnd = n - i;
+
+            result += leftStart * rightEnd;
+
+            last[ch] = i;
         }
-        return res;
+
+        return result;
     }
 }
 //t.c:- o(N)
