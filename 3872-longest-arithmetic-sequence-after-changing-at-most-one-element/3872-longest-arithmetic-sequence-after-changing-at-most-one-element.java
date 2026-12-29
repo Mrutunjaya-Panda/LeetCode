@@ -1,82 +1,47 @@
 class Solution {
-
+    //Approach (2 pointers)
+    //T.C : O(n)
+    //S.C : O(1)
     public int longestArithmetic(int[] nums) {
         int n = nums.length;
 
-        // pre[i]: the longest arithmetic subarray ending at nums[i]
-        // Store the length and common difference, respectively
-        int[][] pre = new int[n][2];
+        //first let's explore case with existing AP's scenarios.
+        int len = 2; //because always 2 length Ap is possible.
+        int result = 3; // we can form atleast of 3 length, as //4 <= nums.length <= 10^5
 
-        pre[0][0] = 1;
-
-        int ans = 1;
-
-        for (int i = 1; i < n; i++) {
-            int d = nums[i] - nums[i - 1];
-
-            if (i > 1 && pre[i - 1][1] == d) {
-                pre[i][0] = pre[i - 1][0] + 1;
-            } else {
-                pre[i][0] = 2;
+        for(int i=2;i<n;i++){
+            if(nums[i] - nums[i-1] == nums[i-1] - nums[i-2]){
+                len++;
+            }else{
+                //reset
+                len = 2;
             }
-
-            pre[i][1] = d;
-            ans = Math.max(ans, pre[i][0]);
+            result = Math.max(result, Math.min(len+1,n));
         }
 
-        // The entire array is already an arithmetic subarray
-        if (ans == n) {
-            return n;
-        }
-
-        // Modify an element adjacent to the longest arithmetic subarray;
-        // this always increases its length by 1
-        ans++;
-
-        // suf[i]: the longest arithmetic subarray starting at nums[i]
-        int[][] suf = new int[n][2];
-
-        suf[n - 1][0] = 1;
-
-        for (int i = n - 2; i >= 0; i--) {
-            int d = nums[i + 1] - nums[i];
-
-            if (i < n - 2 && suf[i + 1][1] == d) {
-                suf[i][0] = suf[i + 1][0] + 1;
-            } else {
-                suf[i][0] = 2;
-            }
-
-            suf[i][1] = d;
-        }
-
-        // Enumerate the element to modify
-        for (int i = 1; i < n - 1; i++) {
-            int d = nums[i + 1] - nums[i - 1];
-
-            // The modified element must be an integer
-            if (d % 2 != 0) {
+        //Now merge scenarios, check copy for d finding.
+        for(int i=1;i<n-1;i++){
+            int gap = nums[i+1] - nums[i-1];
+            if(gap%2 != 0){
+                //not possible, even after replacing, since no replacing value can satisfy.
                 continue;
             }
 
-            int diff = d / 2;
-
-            // Case 1: Append two elements to the left arithmetic subarray
-            if (pre[i - 1][1] == diff) {
-                ans = Math.max(ans, pre[i - 1][0] + 2);
+            int d = gap/2;
+            if (nums[i] - nums[i - 1] == d){
+                continue;
+            }
+            int left = 1, right = 1;
+            //now we merged, now go left and right for max. length subarray AP with that d.
+            for(int j=i-1;j>=1 && nums[j] - nums[j-1] == d;j--){
+                left++;
             }
 
-            // Case 2: Prepend two elements to the right arithmetic subarray
-            if (suf[i + 1][1] == diff) {
-                ans = Math.max(ans, suf[i + 1][0] + 2);
+            for(int j=i+1;j<n-1 && nums[j+1] - nums[j] == d;j++){
+                right++;
             }
-
-            // Case 3: Connect the arithmetic subarrays on both sides
-            if (pre[i - 1][1] == diff && suf[i + 1][1] == diff) {
-                ans = Math.max(ans, pre[i - 1][0] + suf[i + 1][0] + 1);
-            }
+            result = Math.max(result, left+1+right);
         }
-
-        return ans;
+        return result;
     }
 }
