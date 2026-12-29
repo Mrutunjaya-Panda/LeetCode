@@ -7,7 +7,7 @@ class Solution {
 
         //first let's explore case with existing AP's scenarios.
         int len = 2; //because always 2 length Ap is possible.
-        int result = 3; // we can form atleast of 3 length, as //4 <= nums.length <= 10^5
+        int result = 2; // we can form atleast of 3 length, as //4 <= nums.length <= 10^5
 
         for(int i=2;i<n;i++){
             if(nums[i] - nums[i-1] == nums[i-1] - nums[i-2]){
