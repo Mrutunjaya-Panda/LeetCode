@@ -1,31 +1,25 @@
 class Solution {
+
     public String kthDistinct(String[] arr, int k) {
-        int n = arr.length;
-        Set<String> distinct = new HashSet<>();
-        Set<String> duplicate = new HashSet<>();
-        for(String str : arr){
-            if(duplicate.contains(str)){
-                //it is already duplicate.
-                continue;
-            }else if(distinct.contains(str)){
-                //it is a duplicate.
-                distinct.remove(str);
-                duplicate.add(str);
-            }else{
-                distinct.add(str);
-            }
+        Map<String, Integer> frequencyMap = new HashMap<>();
+
+        // First pass: Populate the frequency map
+        for (String str : arr) {
+            frequencyMap.put(str, frequencyMap.getOrDefault(str, 0) + 1);
         }
 
-        //now traverse through the array.
-        for(String str : arr){
-            if(distinct.contains(str)){
-                //means we found 1 distinct
+        // Second pass: Find the k-th distinct string
+        for (String str : arr) {
+            // Check if the current string is distinct
+            if (frequencyMap.get(str) == 1) {
                 k--;
             }
-            if(k == 0){
+            // When k reaches 0, we have found the k-th distinct string
+            if (k == 0) {
                 return str;
             }
         }
+
         return "";
     }
 }
