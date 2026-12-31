@@ -1,16 +1,11 @@
 class Solution {
-    public int findCenter(int[][] edges) {
-        int center = (edges[0][0] == edges[1][0] || edges[0][0] == edges[1][1])
-        ? edges[0][0]
-        : edges[0][1];
 
-        for (int[] edge : edges) {
-            if (edge[0] != center && edge[1] != center) {
-                return -1;
-            }
-        }
-        return center;
+    public int findCenter(int[][] edges) {
+        int[] firstEdge = edges[0];
+        int[] secondEdge = edges[1];
+
+        return (firstEdge[0] == secondEdge[0] || firstEdge[0] == secondEdge[1])
+            ? firstEdge[0]
+            : firstEdge[1];
     }
 }
-//T.C:- O(N)
-//S.C:- O(1)
